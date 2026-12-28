@@ -15,7 +15,8 @@ DiffGrid is a desktop app for Windows, macOS and Linux. It shows what differs be
 - **Folder compare:** every file is marked Changed, Left newer, Right newer, Only left or Only right.
 - **File compare:** changes are highlighted line by line and word by word, with syntax colouring for common languages.
 - **Servers:** compare and copy over SFTP, FTPS or plain FTP, without downloading the whole site first.
-- **Order matching:** line up PHP methods, JSON keys or XML elements that were only moved around.
+- **Order matching:** line up methods, functions, JSON keys or XML elements that were only moved around.
+- **Full screen compare:** just the two files and their changes.
 - **Safe copying:** confirmation before anything is written to a server, and undo for folder copies.
 - **Light and dark themes**, or follow your system.
 
@@ -66,15 +67,16 @@ Click a status at the top to show only those files, or type in **Find a file…*
 ![Two PHP files compared, with changed and added lines highlighted](screenshots/3-file-compare.png)
 
 - **Amber** lines differ, **red** lines are only on the left and **green** lines are only on the right.
-- Click the arrow beside a change to copy it to the other side.
+- Copy a single line with the arrow beside it, or a whole block with the larger arrow.
 - Edit either side directly, then click **Save**.
 - Use **Previous change** and **Next change** (`Shift+F7` and `F7`), or click the marks on the outer edges.
 - **Show only diffs** folds away the unchanged lines.
+- **Full screen** hides everything but the two files. Press `Esc` to come back.
 - You can also use the **Files** tab to open any two files, or paste text into either side.
 
 ### Match the order
 
-When code has been moved around, a plain comparison shows far more differences than there really are. **Match method order** (PHP), **Match key order** (JSON) and **Match element order** (XML) rearrange one side to follow the other, so only real differences stand out.
+When code has been moved around, a plain comparison shows far more differences than there really are. **Match method order** (PHP, Java), **Match function order** (Python, shell scripts), **Match key order** (JSON) and **Match element order** (XML) rearrange one side to follow the other, so only real differences stand out.
 
 ![Methods lined up in the same order on both sides](screenshots/4-match-order.png)
 
@@ -88,6 +90,7 @@ This view is read-only: your files are not changed. Order can matter in some XML
 
 ![The form for adding a server](screenshots/5-add-server.png)
 
+- When choosing a folder, double-click to open it, or type the path and press `Enter`.
 - Passwords are kept in your system's keychain, not in the server list.
 - If a server's identity changes later, DiffGrid warns you and does not sign in.
 - Before anything is copied or saved to a server, DiffGrid asks you to confirm. The sync then runs in the background.
