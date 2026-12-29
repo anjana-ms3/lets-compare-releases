@@ -66,7 +66,8 @@ Click a status at the top to show only those files, or type in **Find a file…*
 
 ![Two PHP files compared, with changed and added lines highlighted](screenshots/3-file-compare.png)
 
-- **Amber** lines differ, **red** lines are only on the left and **green** lines are only on the right.
+- Differences are **red** on the left and **green** on the right. A darker shade marks lines that are new, and the exact characters that changed.
+- Both panes scroll together, up and down and sideways.
 - Copy a single line with the arrow beside it, or a whole block with the larger arrow.
 - Edit either side directly, then click **Save**.
 - Use **Previous change** and **Next change** (`Shift+F7` and `F7`), or click the marks on the outer edges.
